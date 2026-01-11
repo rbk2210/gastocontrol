@@ -1,0 +1,23 @@
+appId: com.gastocontrol.app
+productName: GastoControl
+directories:
+  output: dist
+  buildResources: resources
+
+files:
+  - from: out
+    to: out
+  - from: .
+    filter:
+      - package.json
+
+win:
+  target: nsis
+  icon: resources/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: GastoControl

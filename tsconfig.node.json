@@ -1,0 +1,22 @@
+{
+    "extends": "@electron-toolkit/tsconfig/tsconfig.node.json",
+    "compilerOptions": {
+        "composite": true,
+        "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "noEmit": true,
+        "types": [
+            "node"
+        ],
+        "esModuleInterop": true,
+    },
+    "include": [
+        "electron.vite.config.ts",
+        "src/main/**/*",
+        "src/preload/**/*",
+        "src/preload/**/*.d.ts"
+    ]
+}

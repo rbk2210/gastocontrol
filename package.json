@@ -1,0 +1,45 @@
+{
+  "name": "gasto-control",
+  "productName": "GastoControl",
+  "version": "1.0.0",
+  "description": "Control de finanzas personales, diezmos y ahorros",
+  "main": "./out/main/index.js",
+  "author": "Diego",
+  "homepage": "https://electron-vite.org",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "postinstall": "electron-builder install-app-deps",
+    "seed:history": "npm rebuild better-sqlite3 && node scripts/seed-history.js && npm run postinstall"
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.0",
+    "@electron-toolkit/utils": "^3.0.0",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.5.0",
+    "chart.js": "^4.4.0",
+    "clsx": "^2.0.0",
+    "crypto-js": "^4.2.0",
+    "lucide-react": "^0.292.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@electron-toolkit/tsconfig": "^2.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.16",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-vite": "^2.0.0",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "vite": "^5.0.0"
+  }
+}
